@@ -1,0 +1,20 @@
+code/analysis.py:197: RuntimeWarning: divide by zero encountered in matmul
+  y1, y0 = Zp[:, s] @ w1[j], Zp[:, s] @ w0[j]
+code/analysis.py:197: RuntimeWarning: overflow encountered in matmul
+  y1, y0 = Zp[:, s] @ w1[j], Zp[:, s] @ w0[j]
+code/analysis.py:197: RuntimeWarning: invalid value encountered in matmul
+  y1, y0 = Zp[:, s] @ w1[j], Zp[:, s] @ w0[j]
+code/pls.py:231: RuntimeWarning: divide by zero encountered in matmul
+  out[:, j] = A[:, s] @ u
+code/pls.py:231: RuntimeWarning: overflow encountered in matmul
+  out[:, j] = A[:, s] @ u
+code/pls.py:231: RuntimeWarning: invalid value encountered in matmul
+  out[:, j] = A[:, s] @ u
+   H2a: not supported  diff=0.054
+   H2b: not supported  diff=0.106
+   H4a: supported  diff=-0.026
+   H5a: not supported  diff=0.458
+   H3a: not supported  diff=0.099
+   H3b: not supported  diff=0.153
+   H4b: supported  diff=0.030
+   H5b: not supported  diff=-0.002

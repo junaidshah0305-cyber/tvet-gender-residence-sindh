@@ -1,0 +1,398 @@
+{
+ "items": {
+  "TQ1": {
+   "gender_diff": 0.5172008683437617,
+   "gender_p": 6.17014501130094e-05,
+   "residence_diff": -0.0988095238095239,
+   "residence_p": 0.49663277386881954,
+   "negative": false
+  },
+  "TQ2": {
+   "gender_diff": 0.5837057847018259,
+   "gender_p": 2.3185165505871194e-05,
+   "residence_diff": -0.176190476190476,
+   "residence_p": 0.24253349504021612,
+   "negative": false
+  },
+  "TQ3": {
+   "gender_diff": 0.582377729536458,
+   "gender_p": 2.4236728080801395e-05,
+   "residence_diff": -0.022510822510822148,
+   "residence_p": 0.8829439371292127,
+   "negative": false
+  },
+  "TQ4": {
+   "gender_diff": 0.601200357553314,
+   "gender_p": 9.334128126869073e-06,
+   "residence_diff": -0.15811688311688288,
+   "residence_p": 0.2975272948451742,
+   "negative": false
+  },
+  "TQ5": {
+   "gender_diff": 0.6684203805388838,
+   "gender_p": 1.4502342386445705e-06,
+   "residence_diff": -0.07911255411255436,
+   "residence_p": 0.6119654013646589,
+   "negative": false
+  },
+  "TQ6": {
+   "gender_diff": 0.7516026050312861,
+   "gender_p": 1.2829186245134923e-07,
+   "residence_diff": -0.10530303030303045,
+   "residence_p": 0.508829054557723,
+   "negative": false
+  },
+  "TQ7": {
+   "gender_diff": 0.446762865534414,
+   "gender_p": 0.0009756193338013701,
+   "residence_diff": -0.09274891774891802,
+   "residence_p": 0.5403852959311145,
+   "negative": false
+  },
+  "TQ8": {
+   "gender_diff": 0.5994125909845489,
+   "gender_p": 1.1443205865243264e-05,
+   "residence_diff": -0.18192640692640705,
+   "residence_p": 0.2319030971210248,
+   "negative": false
+  },
+  "TQ9": {
+   "gender_diff": 0.555969863363555,
+   "gender_p": 8.375031858479096e-05,
+   "residence_diff": -0.04761904761904745,
+   "residence_p": 0.7602263184801835,
+   "negative": false
+  },
+  "SCB1": {
+   "gender_diff": 1.1977014429830164,
+   "gender_p": 4.786539027516105e-16,
+   "residence_diff": -0.0792207792207793,
+   "residence_p": 0.6359757054862345,
+   "negative": true
+  },
+  "SCB2": {
+   "gender_diff": 1.098250542714851,
+   "gender_p": 5.97249244120985e-14,
+   "residence_diff": -0.10584415584415607,
+   "residence_p": 0.5237598309778595,
+   "negative": true
+  },
+  "SCB3": {
+   "gender_diff": 1.0229089516026049,
+   "gender_p": 4.976082625720289e-11,
+   "residence_diff": 0.029870129870129603,
+   "residence_p": 0.86356889362947,
+   "negative": true
+  },
+  "SCB4": {
+   "gender_diff": 0.9530838973311195,
+   "gender_p": 5.999693186158072e-11,
+   "residence_diff": -0.13484848484848477,
+   "residence_p": 0.4100176230723861,
+   "negative": true
+  },
+  "MLS1": {
+   "gender_diff": 0.6071255267526499,
+   "gender_p": 1.2431589727939623e-05,
+   "residence_diff": -0.21515151515151532,
+   "residence_p": 0.15983298429883427,
+   "negative": false
+  },
+  "MLS2": {
+   "gender_diff": 0.5895032562891074,
+   "gender_p": 2.5265010842008006e-05,
+   "residence_diff": -0.1166666666666667,
+   "residence_p": 0.44911101499283457,
+   "negative": false
+  },
+  "MLS3": {
+   "gender_diff": 0.5526497254501339,
+   "gender_p": 3.7414061634239756e-05,
+   "residence_diff": -0.1146103896103896,
+   "residence_p": 0.4420602308889643,
+   "negative": false
+  },
+  "MLS4": {
+   "gender_diff": 0.6409143149023113,
+   "gender_p": 1.2758200374706948e-05,
+   "residence_diff": 0.10995670995670981,
+   "residence_p": 0.49406008350210584,
+   "negative": false
+  },
+  "SA1": {
+   "gender_diff": 0.674013535946878,
+   "gender_p": 1.3125470189041715e-06,
+   "residence_diff": -0.1872294372294374,
+   "residence_p": 0.23093885882967324,
+   "negative": false
+  },
+  "SA2": {
+   "gender_diff": 0.6378495722129993,
+   "gender_p": 4.3234089325421525e-06,
+   "residence_diff": -0.1345238095238095,
+   "residence_p": 0.38016210602297706,
+   "negative": false
+  },
+  "SA3": {
+   "gender_diff": 0.5565828119014173,
+   "gender_p": 2.806445037984748e-05,
+   "residence_diff": -0.05064935064935083,
+   "residence_p": 0.7291276625806122,
+   "negative": false
+  },
+  "SN1": {
+   "gender_diff": 0.6043927978546804,
+   "gender_p": 1.8552498883098028e-05,
+   "residence_diff": -0.28766233766233773,
+   "residence_p": 0.06518984662373317,
+   "negative": false
+  },
+  "SN2": {
+   "gender_diff": 0.5795428425488445,
+   "gender_p": 1.952533598310858e-05,
+   "residence_diff": -0.09761904761904727,
+   "residence_p": 0.5189150700598004,
+   "negative": false
+  },
+  "SN3": {
+   "gender_diff": 0.6774613714723539,
+   "gender_p": 1.1613992227826298e-06,
+   "residence_diff": -0.09729437229437243,
+   "residence_p": 0.5288183811175984,
+   "negative": false
+  },
+  "SL1": {
+   "gender_diff": 0.6046226535563783,
+   "gender_p": 1.4802938703759997e-05,
+   "residence_diff": -0.28019480519480533,
+   "residence_p": 0.06790823257086903,
+   "negative": false
+  },
+  "SL2": {
+   "gender_diff": 0.5580130251564293,
+   "gender_p": 1.4387674229366007e-05,
+   "residence_diff": -0.1537878787878788,
+   "residence_p": 0.269838490707959,
+   "negative": false
+  },
+  "SL3": {
+   "gender_diff": 0.49053760694674997,
+   "gender_p": 0.0001289377458535221,
+   "residence_diff": -0.10313852813852842,
+   "residence_p": 0.4659315249363476,
+   "negative": false
+  },
+  "SL4": {
+   "gender_diff": 0.7662878304175713,
+   "gender_p": 1.2113743957067882e-08,
+   "residence_diff": 0.13409090909090882,
+   "residence_p": 0.3770248077843812,
+   "negative": true
+  },
+  "SL5": {
+   "gender_diff": 0.7579874856340187,
+   "gender_p": 9.226313021649034e-08,
+   "residence_diff": -0.17705627705627736,
+   "residence_p": 0.2645821567579221,
+   "negative": true
+  },
+  "SL6": {
+   "gender_diff": 0.803652151704763,
+   "gender_p": 2.0042083903816906e-08,
+   "residence_diff": -0.09534632034632029,
+   "residence_p": 0.5459179704821775,
+   "negative": false
+  },
+  "SL7": {
+   "gender_diff": 0.6451538756225261,
+   "gender_p": 1.517213434039184e-05,
+   "residence_diff": 0.05616883116883109,
+   "residence_p": 0.7338714267686123,
+   "negative": false
+  },
+  "SL8": {
+   "gender_diff": 0.5372749329587538,
+   "gender_p": 8.42725140329548e-05,
+   "residence_diff": -0.14751082251082215,
+   "residence_p": 0.33097272972635117,
+   "negative": false
+  },
+  "SL9": {
+   "gender_diff": 0.623649597752522,
+   "gender_p": 1.3280912653088826e-05,
+   "residence_diff": 0.1718614718614715,
+   "residence_p": 0.2747625598388689,
+   "negative": false
+  },
+  "SL10": {
+   "gender_diff": 0.6294726088622142,
+   "gender_p": 8.048373233262838e-06,
+   "residence_diff": -0.0970779220779221,
+   "residence_p": 0.5334245579832542,
+   "negative": false
+  },
+  "SL11": {
+   "gender_diff": 0.6016600689567104,
+   "gender_p": 1.3731600888537994e-05,
+   "residence_diff": -0.09588744588744591,
+   "residence_p": 0.5300299250402184,
+   "negative": false
+  },
+  "SL12": {
+   "gender_diff": 0.6800664027582686,
+   "gender_p": 1.3061185938225498e-06,
+   "residence_diff": -0.07716450216450221,
+   "residence_p": 0.6249714528752465,
+   "negative": false
+  }
+ },
+ "summary": {
+  "gender: positive items, range of differences": [
+   0.446762865534414,
+   0.803652151704763
+  ],
+  "gender: negative items, range of differences": [
+   0.7579874856340187,
+   1.1977014429830164
+  ],
+  "gender: number of 35 items with women higher": 35,
+  "residence: range of differences, all items": [
+   -0.28766233766233773,
+   0.1718614718614715
+  ],
+  "residence: items with p < 0.05": 0
+ },
+ "agreement_share": {
+  "women": 0.7160807778608825,
+  "men": 0.4878048780487805,
+  "diff": 0.22827589981210206,
+  "p": 1.959986568295729e-12
+ },
+ "employment_by_gender": {
+  "men": {
+   "Contract or temporary": 32,
+   "Full-time": 62,
+   "Part-time": 26,
+   "Unemployed": 75,
+   "other (written in)": 10
+  },
+  "women": {
+   "Contract or temporary": 33,
+   "Full-time": 24,
+   "Part-time": 32,
+   "Unemployed": 77,
+   "other (written in)": 25
+  }
+ },
+ "employment_by_gender_chi2": {
+  "chi2": 15.221677839366468,
+  "df": 3,
+  "p": 0.0016366825176127103
+ },
+ "full_time_share": {
+  "women": 0.1256544502617801,
+  "men": 0.3024390243902439,
+  "rural": 0.19642857142857142,
+  "urban": 0.23636363636363636
+ },
+ "employment_by_residence_chi2": {
+  "chi2": 1.3721022564452623,
+  "df": 3,
+  "p": 0.7120869470881064
+ },
+ "ml_items": [
+  "MLS2",
+  "MLS4"
+ ],
+ "ml_by_employment": {
+  "women | Full-time": {
+   "n": 24,
+   "ml_mean": 3.6875
+  },
+  "women | Part-time": {
+   "n": 32,
+   "ml_mean": 4.359375
+  },
+  "women | Contract or temporary": {
+   "n": 33,
+   "ml_mean": 3.5303030303030303
+  },
+  "women | Unemployed": {
+   "n": 77,
+   "ml_mean": 3.857142857142857
+  },
+  "women | employed minus unemployed": {
+   "diff": 0.013643659711075173,
+   "p": 0.9450406479933281
+  },
+  "men | Full-time": {
+   "n": 62,
+   "ml_mean": 3.403225806451613
+  },
+  "men | Part-time": {
+   "n": 26,
+   "ml_mean": 3.4615384615384617
+  },
+  "men | Contract or temporary": {
+   "n": 32,
+   "ml_mean": 2.96875
+  },
+  "men | Unemployed": {
+   "n": 75,
+   "ml_mean": 3.0933333333333333
+  },
+  "men | employed minus unemployed": {
+   "diff": 0.20666666666666655,
+   "p": 0.3190164224072054
+  }
+ },
+ "ml_by_employment_planned_items": {
+  "women | Full-time": {
+   "n": 24,
+   "ml_mean": 3.7708333333333335
+  },
+  "women | Part-time": {
+   "n": 32,
+   "ml_mean": 4.3125
+  },
+  "women | Contract or temporary": {
+   "n": 33,
+   "ml_mean": 3.6893939393939394
+  },
+  "women | Unemployed": {
+   "n": 77,
+   "ml_mean": 3.840909090909091
+  },
+  "women | employed minus unemployed": {
+   "diff": 0.09448416751787558,
+   "p": 0.6072642602609319
+  },
+  "men | Full-time": {
+   "n": 62,
+   "ml_mean": 3.4919354838709675
+  },
+  "men | Part-time": {
+   "n": 26,
+   "ml_mean": 3.4711538461538463
+  },
+  "men | Contract or temporary": {
+   "n": 32,
+   "ml_mean": 3.1953125
+  },
+  "men | Unemployed": {
+   "n": 75,
+   "ml_mean": 3.1133333333333333
+  },
+  "men | employed minus unemployed": {
+   "diff": 0.29499999999999993,
+   "p": 0.11825459029032155
+  }
+ },
+ "barrier_correlations": {
+  "TQ": 0.5593169756994645,
+  "SA": 0.5308693907576109,
+  "ML": 0.6321090135616697,
+  "SN": 0.5567594433130066,
+  "SL": 0.61993759720207
+ }
+}

@@ -1,0 +1,84 @@
+code/analysis.py:166: RuntimeWarning: divide by zero encountered in matmul
+  y1, y0 = Zp[:, s] @ w1[j], Zp[:, s] @ w0[j]
+code/analysis.py:166: RuntimeWarning: overflow encountered in matmul
+  y1, y0 = Zp[:, s] @ w1[j], Zp[:, s] @ w0[j]
+code/analysis.py:166: RuntimeWarning: invalid value encountered in matmul
+  y1, y0 = Zp[:, s] @ w1[j], Zp[:, s] @ w0[j]
+code/pls.py:231: RuntimeWarning: divide by zero encountered in matmul
+  out[:, j] = A[:, s] @ u
+code/pls.py:231: RuntimeWarning: overflow encountered in matmul
+  out[:, j] = A[:, s] @ u
+code/pls.py:231: RuntimeWarning: invalid value encountered in matmul
+  out[:, j] = A[:, s] @ u
+done: primary
+code/analysis.py:166: RuntimeWarning: divide by zero encountered in matmul
+  y1, y0 = Zp[:, s] @ w1[j], Zp[:, s] @ w0[j]
+code/analysis.py:166: RuntimeWarning: overflow encountered in matmul
+  y1, y0 = Zp[:, s] @ w1[j], Zp[:, s] @ w0[j]
+code/analysis.py:166: RuntimeWarning: invalid value encountered in matmul
+  y1, y0 = Zp[:, s] @ w1[j], Zp[:, s] @ w0[j]
+code/pls.py:231: RuntimeWarning: divide by zero encountered in matmul
+  out[:, j] = A[:, s] @ u
+code/pls.py:231: RuntimeWarning: overflow encountered in matmul
+  out[:, j] = A[:, s] @ u
+code/pls.py:231: RuntimeWarning: invalid value encountered in matmul
+  out[:, j] = A[:, s] @ u
+   H2a: not supported  diff=0.054
+   H2b: not supported  diff=0.201
+   H4a: supported  diff=0.011
+   H5a: not supported  diff=0.490
+   H3a: not supported  diff=0.065
+   H3b: not supported  diff=0.191
+   H4b: supported  diff=0.025
+   H5b: not supported  diff=-0.070
+done: without uniform answering
+code/analysis.py:166: RuntimeWarning: divide by zero encountered in matmul
+  y1, y0 = Zp[:, s] @ w1[j], Zp[:, s] @ w0[j]
+code/analysis.py:166: RuntimeWarning: overflow encountered in matmul
+  y1, y0 = Zp[:, s] @ w1[j], Zp[:, s] @ w0[j]
+code/analysis.py:166: RuntimeWarning: invalid value encountered in matmul
+  y1, y0 = Zp[:, s] @ w1[j], Zp[:, s] @ w0[j]
+code/pls.py:231: RuntimeWarning: divide by zero encountered in matmul
+  out[:, j] = A[:, s] @ u
+code/pls.py:231: RuntimeWarning: overflow encountered in matmul
+  out[:, j] = A[:, s] @ u
+code/pls.py:231: RuntimeWarning: invalid value encountered in matmul
+  out[:, j] = A[:, s] @ u
+   H2a: not supported  diff=0.060
+   H2b: not supported  diff=0.196
+   H4a: supported  diff=0.005
+   H5a: not supported  diff=0.441
+   H3a: not supported  diff=0.120
+   H3b: not supported  diff=0.239
+   H4b: inconclusive  diff=0.059
+   H5b: not supported  diff=-0.007
+done: six-item livelihood
+code/analysis.py:166: RuntimeWarning: divide by zero encountered in matmul
+  y1, y0 = Zp[:, s] @ w1[j], Zp[:, s] @ w0[j]
+code/analysis.py:166: RuntimeWarning: overflow encountered in matmul
+  y1, y0 = Zp[:, s] @ w1[j], Zp[:, s] @ w0[j]
+code/analysis.py:166: RuntimeWarning: invalid value encountered in matmul
+  y1, y0 = Zp[:, s] @ w1[j], Zp[:, s] @ w0[j]
+code/pls.py:231: RuntimeWarning: divide by zero encountered in matmul
+  out[:, j] = A[:, s] @ u
+code/pls.py:231: RuntimeWarning: overflow encountered in matmul
+  out[:, j] = A[:, s] @ u
+code/pls.py:231: RuntimeWarning: invalid value encountered in matmul
+  out[:, j] = A[:, s] @ u
+   H2a: not supported  diff=0.054
+   H2b: not supported  diff=0.239
+   H4a: supported  diff=0.011
+   H5a: not supported  diff=0.490
+   H3a: not supported  diff=0.065
+   H3b: not supported  diff=0.168
+   H4b: supported  diff=0.025
+   H5b: not supported  diff=-0.070
+done: barriers
+   H2a: not supported  diff=-0.010
+   H2b: not supported  diff=0.137
+   H4a: inconclusive  diff=-0.078
+   H5a: not supported  diff=0.490
+   H3a: not supported  diff=0.072
+   H3b: not supported  diff=0.142
+   H4b: inconclusive  diff=0.054
+   H5b: not supported  diff=-0.069
